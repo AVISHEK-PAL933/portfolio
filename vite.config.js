@@ -12,7 +12,7 @@ import react from '@vitejs/plugin-react';
 // • If you deploy to a root user site (YOUR-USERNAME.github.io),
 //   set REPO_NAME = '' (empty string) so the base path becomes '/'.
 // ============================================================================
-const REPO_NAME = 'avishek-pal-portfolio';
+const REPO_NAME = 'portfolio';
 
 function resolveBasePath() {
   if (process.env.VITE_BASE_PATH) {
